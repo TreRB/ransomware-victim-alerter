@@ -1,0 +1,11 @@
+customers:
+  - domain: zzqq-unlikely-valtik-test.example
+    company: "Zzqq Unlikely Valtik Test Fixture LLC"
+    synonyms: ["Zzqq Test Fixture", "Zzqq Valtik"]
+    alert_email: soc@valtikstudios.com
+    contact: "ops@valtikstudios.com"
+
+global:
+  check_interval_minutes: 15
+  include_descriptions: true
+  keyword_matching: false
